@@ -92,6 +92,7 @@ let package = Package(
                 "Services/SunburstGeometry.swift",
                 "Services/DiskMapVisualizationFilterModel.swift",
                 "Services/ChartViewportTransform.swift",
+                "Services/ContentDuplicateFinder.swift",
                 "Services/SystemIntegration.swift",
                 "Services/TreemapChartModel.swift",
                 "Services/TreemapColorResolver.swift",
