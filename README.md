@@ -6,6 +6,10 @@
 
 A fast, native macOS disk space analyzer that makes crowded drives easy to understand. Scan folders and volumes, explore where your storage is going, compare results over time, and safely clean up — all without leaving the app. Visit the [Radix website](https://tryradix.app) to learn more!
 
+## Repository attribution
+
+This repository is Articial's fork of [colinvkim/Radix](https://github.com/colinvkim/Radix), the original native macOS disk analyzer by Colin Kim. The product documentation, screenshots, installation methods and release links below refer to upstream Radix unless explicitly stated otherwise. This fork is not a separately published app.
+
 ## Why Radix?
 
 Storage fills up quietly. Radix makes it obvious where it went — no Terminal commands, no waiting through scans that crawl forever. Point it at a folder, sit back, and explore a clean visual breakdown of directories and files.
